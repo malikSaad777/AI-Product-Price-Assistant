@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Samsung Galaxy S24",
+    "price": 219999,
+    "currency": "PKR"
+  },
+  {
+    "name": "iPhone 15",
+    "price": 249999,
+    "currency": "PKR"
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "price": 89999,
+    "currency": "PKR"
+  },
+  {
+    "name": "Dell XPS 13",
+    "price": 329999,
+    "currency": "PKR"
+  }
+]
