@@ -46,8 +46,8 @@ ai-product-price-assistant/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ai-product-price-assistant.git
-   cd ai-product-price-assistant
+   git clone https://github.com/YOUR_USERNAME/AI-Product-Price-Assistant.git
+   cd AI-Product-Price-Assistant
    ```
 
 2. Create and activate a virtual environment:
