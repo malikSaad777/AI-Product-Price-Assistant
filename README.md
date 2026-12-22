@@ -266,3 +266,5 @@ python -m unittest discover -s tests -v
 - [llama.cpp server and OpenAI-compatible API](https://github.com/ggml-org/llama.cpp/tree/master/tools/server)
 - [llama.cpp function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md)
 - [Anthropic tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+
+#NEXLEVR
